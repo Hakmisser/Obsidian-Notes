@@ -21,3 +21,4 @@ The Endurance Test is a human subject trial conducted by [[Zeta Site]] during th
 - [[Zeta Site]] has a partnership with Cirrostore, the company that produces CHNO Boost Patch, which eventually gets dissolved due to concerns of public safety.
 - [[Waylon Warner]] suffers from an illness that pushes his research for DE-6 eventually turning into the [[Obsidian Notes/Mimikked/Shows/MIsc/Z-FUEL/Story/Z-FUEL|Z-FUEL]] mascot.
 - The investigator group includes an Ex-[[Zeta Site]] Scientist who was deeply involved in the makings of DE-4.
+- [[Waylon Warner]] gives personal logs throughout the series detailing his success, illness, and eventual downfall.
